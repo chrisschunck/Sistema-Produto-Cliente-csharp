@@ -325,7 +325,7 @@ public class Program
             Console.WriteLine($"Erro inesperado, {exception.Message}");
         }
         finally {
-            Consolw.WriteLine("Bloco finalizado");
+            Console.WriteLine("Bloco finalizado");
         }
     }
     private static void ObterTodosOsClientes()
